@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0281/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5b0281/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 抱一函三祕訣
+  date: '2015-08-29 00:15:40.001204'
+  source:
+    repository: kanripo
+    path: KR5b0281
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0281_000-HFL.yaml, hash: 'sha256:b77ebaf833a0df217ebc99617fc89b47713b57afb1fae2596d2aea5ab60c370a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0281_000-HFL.markers.yaml, hash: 'sha256:3d548707daceda9d5583b248517ec152fab0557e3eb51b974d1f18855979bf29'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0281_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 7737
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:871c37c672b29798c10e73afc91cdfed97ac09fb36e428d16727a3052ee6698e
